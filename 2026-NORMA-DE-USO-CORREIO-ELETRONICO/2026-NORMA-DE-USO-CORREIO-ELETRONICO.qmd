@@ -5,7 +5,7 @@ author: "Departamento de Tecnologia da Informação — Diretoria de Gestão Est
 header: |
   Pró-Reitoria de Governança, Integridade e Tecnologia da Informação
 lang: pt-BR
-date: "06/18/2026"
+date: "2026-11-27"
 format:
   clx-html: default
   clx-pdf:

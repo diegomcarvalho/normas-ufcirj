@@ -4,7 +4,7 @@ description: "Estabelece as regras de concessão, utilização, suspensão e rev
 header: |
   Pró-Reitoria de Governança, Integridade e Tecnologia da Informação
 lang: pt-BR
-date: "2026-09-01"
+date: "2026-11-27"
 format:
   clx-html: default
   clx-pdf:
