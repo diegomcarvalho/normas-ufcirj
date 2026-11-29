@@ -1,6 +1,7 @@
 ---
 title: "Norma de Infraestrutura de TIC de Terceiros nas Dependências da UFCIRJ"
 description: "Estabelece as regras e os procedimentos para a implantação, operação, manutenção, alteração e desativação de infraestrutura de Tecnologia da Informação e Comunicação (TIC) de terceiros nas dependências da Universidade Federal de Ciência e Inovação do Rio de Janeiro."
+author: "Diego Carvalho e Luciana Faletti"
 header: |
   Pró-Reitoria de Governança, Integridade e Tecnologia da Informação
 lang: pt-BR

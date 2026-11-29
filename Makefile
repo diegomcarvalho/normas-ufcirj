@@ -12,6 +12,7 @@ QUARTO    ?= quarto
 EXTENSION ?= diegomcarvalho/ufci-rj-lex
 PDF_DIR   := PDF
 HTML_DIR  := HTML
+MD_DIR    := MD
 STAMP     := .ufci-rj-lex.installed
 
 # Subdiretorios que contem DIR/DIR.qmd
@@ -20,10 +21,12 @@ NORMAS := $(foreach d,$(DIRS),$(if $(wildcard $(d)/$(d).qmd),$(d)))
 
 PDFS  := $(addprefix $(PDF_DIR)/,$(addsuffix .pdf,$(NORMAS)))
 HTMLS := $(addprefix $(HTML_DIR)/,$(addsuffix .html,$(NORMAS)))
+MDS := $(addprefix $(MD_DIR)/,$(addsuffix .md,$(NORMAS)))
+
 
 $(if $(NORMAS),,$(warning Nenhuma norma encontrada (esperado: SUBDIR/SUBDIR.qmd)))
 
-.PHONY: all pdf html extensions list clean distclean
+.PHONY: all pdf md html extensions list clean distclean
 .SECONDARY:
 .NOTPARALLEL:
 
@@ -33,12 +36,14 @@ pdf: $(PDFS)
 
 html: $(HTMLS)
 
+md: $(MDS)
+
 extensions: $(addsuffix /$(STAMP),$(NORMAS))
 
 list:
 	@printf '%s\n' $(NORMAS)
 
-$(PDF_DIR) $(HTML_DIR):
+$(PDF_DIR) $(HTML_DIR) $(MD_DIR):
 	mkdir -p $@
 
 # Instala a extensao ufci-rj-lex no subdiretorio da norma
@@ -57,13 +62,17 @@ $(HTML_DIR)/$(1).html: $(1)/$(1).qmd $(1)/$(STAMP) | $(HTML_DIR)
 	cd $(1) && $(QUARTO) render $(1).qmd --to=clx-html
 	cp -f $(1)/$(1).html $$@
 	@if [ -d "$(1)/$(1)_files" ]; then rm -rf "$(HTML_DIR)/$(1)_files"; cp -R "$(1)/$(1)_files" "$(HTML_DIR)/$(1)_files"; fi
+
+$(MD_DIR)/$(1).md: $(1)/$(1).qmd $(1)/$(STAMP) | $(MD_DIR)
+	cd $(1) && $(QUARTO) render $(1).qmd --to=clx-gfm
+	cp -f $(1)/$(1).md $$@
 endef
 
 $(foreach n,$(NORMAS),$(eval $(call NORMA_RULES,$(n))))
 
 # Remove as saidas geradas (mantem a extensao instalada)
 clean:
-	rm -rf $(PDF_DIR) $(HTML_DIR)
+	rm -rf $(PDF_DIR) $(HTML_DIR) $(MD_DIR)
 	@for n in $(NORMAS); do rm -rf "$$n/$$n.pdf" "$$n/brasao.pdf" "$$n/brasao-versao-oficial.jpg" "$$n/cefet-lex.cls" "$$n/_extensions" "$$n/.ufci-rj-lex.installed" "$$n/$$n.html" "$$n/$${n}_files"; done
 
 # Remove tudo, inclusive as extensoes instaladas

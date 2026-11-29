@@ -1,7 +1,7 @@
 ---
 title: "Norma de Acesso Remoto a Recursos Computacionais"
 description: "Estabelece as regras de concessão, utilização, renovação, suspensão e revogação do acesso remoto a recursos computacionais da Universidade Federal de Ciência e Inovação do Rio de Janeiro."
-author: "Diretoria de Tecnologia da Informação — Pró-Reitoria de Governança, Integridade e Tecnologia da Informação"
+author: "Diego Carvalho e Luciana Faletti"
 header: |
   Pró-Reitoria de Governança, Integridade e Tecnologia da Informação
 lang: pt-BR

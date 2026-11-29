@@ -1,6 +1,7 @@
 ---
 title: "Norma de Acesso aos Sistemas Corporativos SIE e SUAP e ao Sistema de Chamados"
 description: "Estabelece as regras de concessão, utilização, suspensão e revogação do acesso aos sistemas corporativos SIE e SUAP e ao Sistema de Chamados da Universidade Federal de Ciência e Inovação do Rio de Janeiro."
+author: "Diego Carvalho e Luciana Faletti"
 header: |
   Pró-Reitoria de Governança, Integridade e Tecnologia da Informação
 lang: pt-BR

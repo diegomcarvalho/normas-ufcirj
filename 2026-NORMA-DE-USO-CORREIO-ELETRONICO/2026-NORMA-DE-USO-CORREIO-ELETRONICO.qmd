@@ -1,7 +1,7 @@
 ---
 title: "Norma de Uso das Contas de Correio Eletrônico Institucionais"
 description: "Estabelece as regras de concessão, utilização, suspensão e revogação das contas de correio eletrônico institucionais da Universidade Federal de Ciência e Inovação do Rio de Janeiro."
-author: "Departamento de Tecnologia da Informação — Diretoria de Gestão Estratégica"
+author: "Diego Carvalho e Luciana Faletti"
 header: |
   Pró-Reitoria de Governança, Integridade e Tecnologia da Informação
 lang: pt-BR
