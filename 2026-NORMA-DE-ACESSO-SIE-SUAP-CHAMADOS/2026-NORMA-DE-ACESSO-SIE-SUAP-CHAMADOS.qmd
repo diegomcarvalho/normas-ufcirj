@@ -115,7 +115,7 @@ format:
 ##### forem identificadas violações a esta Norma ou a outras normas institucionais; ou
 ##### houver risco à segurança da informação ou à infraestrutura tecnológica da UFCIRJ.
 
-### Encerrado o vínculo do usuário com a UFCIRJ, os perfis de acesso aos sistemas são suspensos após o encerramento do vínculo, observadas a POSIN e as normas específicas de guarda de informação.
+### Encerrado o vínculo do usuário com a UFCIRJ, os perfis de acesso aos sistemas são suspensos, observadas a determinações da POSIN e as normas específicas de guarda de informação.
 
 #### O Diretor da DTINF pode, mediante justificativa documentada, postergar a suspensão por até 6 (seis) meses, dando ciência ao Gestor de Segurança da Informação.
 

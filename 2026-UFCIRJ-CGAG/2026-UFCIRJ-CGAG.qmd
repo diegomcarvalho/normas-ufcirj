@@ -1,0 +1,219 @@
+---
+title: "Regimento do Comitê de Governança da Alta Gestão"
+description: "Este Regimento tem por finalidade estabelecer os aspectos de organização e funcionamento do Comitê de Governança da Alta Gestão da Universidade Federal de Ciência e Inovação do Rio de Janeiro."
+author: Diego Carvalho
+date: "11/29/2026"
+format:
+  clx-html: default
+  clx-pdf:
+    keep-tex: false
+    classoption: [capitulo]
+---
+
+
+
+=capítulo Da Finalidade
+
+=artigo Este Regimento estabelece a organização e o funcionamento do Comitê de Governança da Alta Gestão (CGAG) da Universidade Federal de Ciência e Inovação do Rio de Janeiro (UFCIRJ), em conformidade com:
+
+=inciso Instrução Normativa Conjunta MP/CGU nº 01, de 10 de maio de 2016;
+
+=inciso Decreto nº 9.203, de 22 de novembro de 2017;
+
+=inciso Decreto nº 12.198, de 24 de setembro de 2024, que institui a Estratégia Federal de Governo Digital para o período de 2024 a 2027 e a Infraestrutura Nacional de Dados, inclusive quanto ao Comitê de Governança Digital de que trata o seu art. 5º;
+
+=inciso Portaria SGD/MGI nº 6.618, de 25 de setembro de 2024, e suas alterações, no que se refere à composição do Comitê de Governança Digital; e
+
+=inciso Art. 5º da Portaria nº 19, de 29 de maio de 2017.
+
+=capítulo Do Comitê de Governança da Alta Gestão
+
+=artigo O CGAG é o órgão colegiado permanente, de natureza deliberativa e de caráter estratégico e normativo, que tem a finalidade de estabelecer diretrizes e adotar medidas para a sistematização de práticas relacionadas à governança, ao desenvolvimento digital, à gestão de riscos e aos controles internos no âmbito da UFCIRJ.
+
+=parágrafo O CGAG exerce as atribuições de Comitê de Governança Digital de que trata o art. 5º do Decreto nº 12.198, de 24 de setembro de 2024.
+
+=capítulo Da Composição e do Assessoramento
+
+=artigo O CGAG é composto por:
+
+=inciso Reitor;
+
+=inciso Pró-Reitores;
+
+=inciso Diretores Sistêmicos; e
+
+=inciso Diretores dos *campi*.
+
+=parágrafo O CGAG é presidido pelo Reitor.
+
+=parágrafo Os membros têm direito a voz e voto.
+
+=parágrafo Na ausência de membro titular, o seu substituto eventual o representa, com direito a voz e voto.
+
+=parágrafo O Diretor da Diretoria de Tecnologia da Informação (DTINF) integra o CGAG na condição de Diretor Sistêmico.
+
+=artigo O CGAG é assessorado por:
+
+=inciso Chefe do Departamento de Desenvolvimento Institucional; e
+
+=inciso Encarregado pelo Tratamento de Dados Pessoais (DPO).
+
+=parágrafo Os assessores têm direito a voz, mas não a voto.
+
+=artigo A participação no CGAG é considerada prestação de serviço público relevante, não remunerada.
+
+=capítulo Das Atribuições dos Membros
+
+=artigo Incumbe à presidência do CGAG:
+
+=inciso presidir as sessões e demais atividades do Comitê;
+
+=inciso estabelecer o calendário de reuniões ordinárias e convocar reuniões extraordinárias;
+
+=inciso aprovar a pauta das reuniões;
+
+=inciso decidir, em caso de empate, mediante voto de qualidade;
+
+=inciso autorizar a presença nas reuniões de pessoas que possam contribuir para os trabalhos do Comitê;
+
+=inciso designar responsáveis ou grupos de trabalho para o aprofundamento de estudos sobre assuntos técnicos e para o desenvolvimento de projetos especiais;
+
+=inciso zelar pela observância da Política de Segurança da Informação na UFCIRJ;
+
+=inciso decidir as questões de ordem relativas à aplicação deste Regimento;
+
+=inciso expedir, *ad referendum* do Comitê, em caso de urgência, decisões, normas complementares relativas ao funcionamento do Comitê e à ordem dos trabalhos, e atos administrativos, observado o disposto no parágrafo único; e
+
+=inciso cumprir e fazer cumprir este Regimento.
+
+=parágrafo As decisões, normas e atos expedidos *ad referendum* produzem efeitos imediatos, mas devem ser convalidados pelo Comitê na reunião seguinte, para a qual o tema é obrigatoriamente incluído na pauta; se não convalidados, perdem a eficácia a partir da deliberação do Comitê, sem prejuízo dos efeitos já produzidos.
+
+=artigo São atribuições dos membros do CGAG:
+
+=inciso participar das reuniões ordinárias e extraordinárias do Comitê;
+
+=inciso analisar, debater e votar as matérias em discussão, inclusive na condição de relator, quando designado;
+
+=inciso realizar os estudos e pesquisas necessários ao desenvolvimento das atividades do Comitê;
+
+=inciso propor a designação de comissões ou grupos de trabalho para atuarem, em caráter consultivo, sobre os temas de governança e gestão de riscos, em apoio à tomada de decisões do Comitê;
+
+=inciso propor a inclusão de matérias nas pautas das reuniões; e
+
+=inciso participar de ações de capacitação relativas aos temas do Comitê.
+
+=artigo São atribuições dos assessores do CGAG:
+
+=inciso prestar apoio nos assuntos relacionados à implementação e ao desenvolvimento da governança, da gestão de riscos e dos controles internos e do desenvolvimento digital no âmbito da UFCIRJ;
+
+=inciso promover a articulação com as respectivas áreas e comunidades;
+
+=inciso conduzir os estudos demandados pela presidência para instruir as decisões do Comitê; e
+
+=inciso emitir pareceres sobre temas afetos às suas competências.
+
+=capítulo Das Reuniões
+
+=artigo O CGAG reúne-se, ordinariamente, a cada trimestre e, extraordinariamente, quando convocado pela presidência.
+
+=parágrafo As reuniões ordinárias são convocadas com antecedência mínima de 5 (cinco) dias úteis.
+
+=parágrafo As reuniões extraordinárias são convocadas com antecedência mínima de 24 (vinte e quatro) horas.
+
+=artigo As reuniões instalam-se com a presença da maioria absoluta dos membros, e as deliberações são tomadas por maioria simples dos votos dos presentes.
+
+=parágrafo Têm direito a voto os membros titulares e, na ausência destes, os respectivos substitutos eventuais.
+
+=artigo Nas reuniões do CGAG, um secretário designado pela presidência auxilia na coordenação dos trabalhos e na lavratura da ata.
+
+=artigo O CGAG, por meio da presidência, pode convidar terceiros para participar de suas reuniões ou compor equipes de trabalho, a fim de prestar suporte técnico.
+
+=artigo As reuniões podem ocorrer de forma presencial, virtual ou híbrida.
+
+=parágrafo As gravações das reuniões virtuais e híbridas, quando existentes, são mantidas até a aprovação da ata correspondente.
+
+=artigo As reuniões são registradas em ata, que deve ser aprovada pelo Comitê na reunião seguinte e divulgada em local próprio no portal da UFCIRJ, resguardadas as informações sigilosas ou protegidas por lei.
+
+=capítulo Das Competências
+
+=artigo Compete ao CGAG:
+
+=inciso auxiliar a administração na implementação e na manutenção de processos, estruturas e mecanismos adequados à incorporação dos princípios e diretrizes da governança pública;
+
+=inciso promover iniciativas que implementem o acompanhamento de resultados, promovam soluções para a melhoria do desempenho institucional e aprimorem o processo decisório;
+
+=inciso promover e acompanhar a implementação das medidas, mecanismos e práticas organizacionais de governança definidos pelo Comitê Interministerial de Governança (CIG);
+
+=inciso promover práticas e princípios de conduta e padrões de comportamento alinhados às melhores práticas de ética e integridade do serviço público;
+
+=inciso institucionalizar estruturas adequadas de governança, gestão de riscos e controles internos;
+
+=inciso promover o desenvolvimento contínuo dos agentes públicos e incentivar a adoção de boas práticas de governança, gestão de riscos e controles internos;
+
+=inciso zelar pela aderência às regulamentações, leis, códigos, normas e padrões na condução das políticas e na prestação de serviços de interesse público;
+
+=inciso articular a integração dos agentes responsáveis pela governança, pela gestão de riscos e pelos controles internos;
+
+=inciso institucionalizar a responsabilidade dos agentes públicos na prestação de contas, na transparência e na efetividade das informações;
+
+=inciso aprovar diretrizes, metodologias e mecanismos para a comunicação e a institucionalização da gestão de riscos e dos controles internos;
+
+=inciso supervisionar o mapeamento e a avaliação dos riscos-chave que possam comprometer a prestação de serviços de interesse público;
+
+=inciso liderar a institucionalização da gestão de riscos e dos controles internos, oferecendo suporte à sua efetiva implementação;
+
+=inciso estabelecer limites de exposição a riscos globais, bem como limites de alçada no nível de unidade, política pública ou atividade;
+
+=inciso aprovar o método de priorização de temas e macroprocessos para o gerenciamento de riscos e a implementação dos controles internos;
+
+=inciso elaborar manifestações técnicas e emitir recomendações para o aprimoramento da governança, da gestão de riscos e dos controles internos;
+
+=inciso aprovar a política e as diretrizes de Governança Digital e de Gestão da Tecnologia da Informação da UFCIRJ;
+
+=inciso aprovar as normas e os procedimentos de governança digital e de gestão da tecnologia da informação, observado o rito previsto no art. 18;
+
+=inciso monitorar os resultados e avaliar a gestão da Política de Governança Digital e de Gestão da Tecnologia da Informação, em consonância com a legislação vigente;
+
+=inciso aprovar as diretrizes do Plano Diretor de Tecnologia da Informação e Comunicação (PDTIC) e suas revisões, e avaliar sua execução;
+
+=inciso aprovar o Plano de Transformação Digital (PTD);
+
+=inciso aprovar o Plano de Dados Abertos (PDA);
+
+=inciso deliberar sobre prioridades na formulação e na execução de planos e projetos relacionados à Tecnologia da Informação e Comunicação, incluindo serviços públicos digitais e gestão de riscos em tecnologia da informação;
+
+=inciso avaliar os sistemas de informação da UFCIRJ e propor atualizações, revisões e desativações;
+
+=inciso deliberar sobre o Plano Anual de Contratações de soluções de Tecnologia da Informação e Comunicação;
+
+=inciso aprovar, monitorar e avaliar as ações para adesão à Plataforma de Cidadania Digital e realizar interlocução com o seu Comitê Gestor;
+
+=inciso monitorar o cumprimento das recomendações do Sistema de Administração dos Recursos de Tecnologia da Informação (SISP) e das determinações do Governo Federal quanto aos projetos e ações de Tecnologia da Informação e Comunicação; e
+
+=inciso monitorar a execução das recomendações, orientações e deliberações do próprio Comitê.
+
+=capítulo Das Disposições Gerais
+
+=artigo O cronograma das reuniões ordinárias do exercício e das respectivas atividades deve ser divulgado na primeira reunião ordinária do exercício.
+
+=artigo A implementação de todas as iniciativas relacionadas à governança, ao desenvolvimento digital, à gestão de riscos e aos controles internos no âmbito da UFCIRJ deve ser submetida ao CGAG para conhecimento, análise e aprovação.
+
+=artigo A aprovação, a revisão e a revogação de normas de governança digital e de gestão da tecnologia da informação observam o seguinte rito:
+
+=inciso elaboração e instrução técnica da minuta pela DTINF;
+
+=inciso coordenação e revisão técnica pelo Gestor de Segurança da Informação, nos termos da Política de Segurança da Informação (POSIN);
+
+=inciso deliberação sobre o conteúdo relativo à segurança da informação pelo Comitê de Segurança da Informação (CSI), nos termos da POSIN;
+
+=inciso aprovação final pelo CGAG; e
+
+=inciso publicação do ato aprovado pelos canais oficiais de normativos internos da UFCIRJ.
+
+=parágrafo Nas hipóteses de urgência, aplica-se o disposto no art. 6º, inciso IX, devendo a decisão *ad referendum* ser convalidada pelo Comitê na reunião seguinte.
+
+=artigo Este Regimento pode ser revisto por proposta de, no mínimo, dois terços dos membros, mediante aprovação da maioria absoluta do Comitê.
+
+=artigo Os casos omissos são resolvidos por deliberação do Comitê, ouvida a presidência.
+
+=artigo Este Regimento entra em vigor na data de sua publicação, após a aprovação pelo CGAG.

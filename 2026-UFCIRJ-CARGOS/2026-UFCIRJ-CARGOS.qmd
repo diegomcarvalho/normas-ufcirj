@@ -1,0 +1,56 @@
+---
+title: "Denominação dos Titulares e Distribuição de CD, FG e FCC"
+description: "Esta Resolução dispõe sobre a denominação dos titulares e a distribuição dos Cargos de Direção (CD), das Funções Gratificadas (FG) e das Funções Comissionadas de Coordenação de Curso (FCC) da Universidade Federal de Ciência e Inovação do Rio de Janeiro."
+author: Diego Carvalho
+header: Conselho Universitário Pro Tempore
+date: "[data]"
+format:
+  clx-html: default
+  clx-pdf:
+    keep-tex: false
+    classoption: [capitulo]
+---
+
+=capítulo Das disposições gerais
+
+=artigo Esta Resolução estabelece a denominação dos titulares das unidades da Universidade Federal de Ciência e Inovação do Rio de Janeiro (UFCIRJ) e a correspondência entre cada titular e o Cargo de Direção (CD), a Função Gratificada (FG) ou a Função Comissionada de Coordenação de Curso (FCC) que lhe cabe.
+
+=artigo A quantidade de cargos e funções de cada nível não pode exceder a distribuição fixada em lei e em ato do Ministro de Estado da Educação.
+
+=parágrafo A criação, a extinção ou a alteração de nível de unidade depende de aprovação do Conselho Universitário, observado o limite previsto no *caput*.
+
+=capítulo Da denominação dos titulares
+
+=artigo Os titulares das unidades da UFCIRJ terão as seguintes denominações e distribuição de cargos de direção e funções:
+
+=inciso Reitor(a) – CD-1;
+
+=inciso Vice-Reitor(a) e Pró-Reitor(a) – CD-2;
+
+=inciso Pró-Reitor(a) Adjunto(a), Diretor(a) de Campus, Diretor(a) de Unidade Acadêmica, Chefe de Gabinete, Procurador(a)-Chefe, Chefe da Auditoria Interna, Prefeito(a) e Corregedor(a) – CD-3;
+
+=inciso Assessor(a) da Reitoria,   Gerente Acadêmico(a) de Campus, Gerente Administrativo(a) de Campus, Chefe de Coordenadoria e Coordenador(a) de Centro Interdisciplinar – CD-4;
+
+=inciso Chefe de Departamento, Chefe da Secretaria-Geral da Reitoria, Chefe da Biblioteca, Ouvidor(a)-Geral e [Secretário(a) de Pró-Reitoria] – FG-1;
+
+=inciso Chefe de Divisão – FG-2;
+
+=inciso Chefe de Serviço, Chefe de Secretaria Acadêmica e Chefe de Seção – FG-3;
+
+=inciso Coordenador(a) de Curso de Graduação e de Pós-Graduação *stricto sensu* – FCC.
+
+=parágrafo A FCC tem nível único e só pode ser exercida por servidor que desempenhe a coordenação de cursos técnicos, tecnológicos, de graduação ou de pós-graduação *stricto sensu*.
+
+=parágrafo Em cada campus, o(a) Diretor(a) de Campus é auxiliado(a) pelo(a) Gerente Acadêmico(a) e pelo(a) Gerente Administrativo(a), ambos(as) no CD-4, não havendo cargo de Vice-Diretor(a) de Campus.
+
+=capítulo Das disposições transitórias
+
+=artigo Durante a fase de implantação da Universidade, o(a) Reitor(a) poderá designar, por ato próprio, os titulares das unidades da UFCIRJ, observada a denominação prevista nesta Resolução, mediante a utilização de CD ou FG de nível distinto do nela previsto, desde que não haja CD ou FG disponível compatível com a denominação.
+
+=capítulo Das disposições finais
+
+=artigo Os valores de CD, FG e FCC são os fixados na legislação federal vigente, e esta Resolução não os reproduz.
+
+=artigo Os casos omissos serão resolvidos pelo(a) Reitor(a), ouvido o Conselho Universitário.
+
+=artigo Esta Resolução entra em vigor na data de sua publicação.
